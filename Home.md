@@ -19,5 +19,5 @@ From mean of response, streak, first_home_line, and all the strikeout variables 
 
 This pattern is mimicked again from the gini importance. Here, streaks has a 0.97 gini importance so it is most certainly cheating. But the other bad variables also lead the way. 
 
-The remaining variables are thus ground out fly out, walks per game, month, days_since_last_game. From all the above metrics we expect these to be fairly poor predictors. 
+The remaining variables are thus ground out fly out, walks per game, month, days_since_last_game. From all the above metrics I expect these to be fairly poor predictors. 
 
