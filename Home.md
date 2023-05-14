@@ -21,3 +21,5 @@ This pattern is mimicked again from the gini importance. Here, streaks has a 0.9
 
 The remaining variables are thus ground out fly out, walks per game, month, days_since_last_game. From all the above metrics I expect these to be fairly poor predictors. 
 
+Running on a logistic regression with a 70/30 split, I have an accuracy of 0.55, barely better than random. The remaining predictors are not very good. 
+
